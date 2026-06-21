@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================= -->
+  <!-- TODO[META]: update title/description once final project copy   -->
+  <!-- is in. Keep it specific — recruiters & search both read this.  -->
+  <!-- ============================================================= -->
+  <title>Sohom Das — Mechanical / CAD Design Engineer</title>
+  <meta name="description" content="CAD design portfolio of Sohom Das, Motorsports Engineering student at Purdue. SolidWorks assemblies, sheet metal, surfacing, simulation (FEA) and detailed drawings from Vertically Integrated Projects (VIP) teamwork." />
+  <meta name="author" content="Sohom Das" />
+
+  <!-- Open Graph / social. TODO[META]: set og:url + a raster og:image (1200x630) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sohom Das — Mechanical / CAD Design Engineer" />
+  <meta property="og:description" content="SolidWorks CAD portfolio — assemblies, sheet metal, surfacing, FEA & drawings." />
+  <!-- <meta property="og:url" content="https://USERNAME.github.io/" /> -->
+  <!-- <meta property="og:image" content="https://USERNAME.github.io/assets/images/og-cover.jpg" /> -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%2314202b'/><text x='50' y='68' font-family='monospace' font-size='52' font-weight='700' fill='%23e8e7e1' text-anchor='middle'>SD</text></svg>" />
+
+  <!-- Fonts: Archivo (industrial grotesque) + IBM Plex Mono (data labels). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Fixed corner crosshair HUD (decorative, pointer-driven; hidden on touch) -->
+  <div class="hud" aria-hidden="true">
+    <span class="hud__tick">+</span>
+    <span class="hud__coord" id="hud-coord">X:000 Y:000</span>
+  </div>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top" aria-label="Sohom Das — home">
+        <span class="brand__mark">SD</span>
+        <span class="brand__meta">
+          <span class="brand__name">Sohom Das</span>
+          <span class="brand__role mono">MECH / CAD DESIGN ENGINEER</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#featured">Projects</a>
+        <ul class="nav__links" aria-label="Contact">
+          <!-- TODO[LINKS]: replace href values with your real profiles -->
+          <li><a class="nav__ext mono" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a class="nav__ext mono" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a class="nav__ext mono" href="mailto:sohomd913@gmail.com">Email ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="work" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow mono"><span class="eyebrow__no">01</span> / OVERVIEW</p>
+          <!-- TODO[COPY]: this hero is grounded in real CAD/motorsports work.
+               Tweak wording to match your exact experience if needed. -->
+          <h1 id="hero-title" class="hero__title">
+            I design <em>manufacturable</em> mechanical hardware in SolidWorks.
+          </h1>
+          <p class="hero__lede">
+            Motorsports Engineering student at Purdue building parts and full
+            assemblies on a Vertically Integrated Projects (VIP) team — from
+            first sketch and DFM intent through sheet&nbsp;metal, surfacing,
+            FEA, and fully&nbsp;dimensioned drawings ready for the shop.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--solid" href="#featured">View featured project ↓</a>
+            <!-- TODO[LINKS]: point this at your résumé PDF (drop it in /assets) -->
+            <a class="btn btn--ghost mono" href="#" aria-label="Download résumé (PDF)">RÉSUMÉ.pdf</a>
+          </div>
+
+          <!-- Spec strip — "fast facts" as drawing callouts -->
+          <dl class="spec-strip" aria-label="Summary statistics">
+            <!-- TODO[COPY]: update these numbers to your real figures -->
+            <div class="spec"><dt class="mono">DISCIPLINE</dt><dd>Motorsports Eng.</dd></div>
+            <div class="spec"><dt class="mono">PRIMARY&nbsp;CAD</dt><dd>SolidWorks</dd></div>
+            <div class="spec"><dt class="mono">TEAM</dt><dd>Purdue VIP</dd></div>
+            <div class="spec"><dt class="mono">FOCUS</dt><dd>Design&nbsp;for&nbsp;Mfg.</dd></div>
+          </dl>
+        </div>
+
+        <!-- Hero figure with dimension callouts -->
+        <figure class="hero__fig">
+          <div class="dim dim--top"><span class="mono">SCALE 1:1 — NTS</span></div>
+          <div class="hero__frame">
+            <!-- TODO[IMAGE]: replace src with assets/images/hero.jpg (your best render) -->
+            <img src="assets/images/hero.svg" alt="Placeholder: isometric render of the featured CAD assembly. Replace with a real SolidWorks render." width="1000" height="640" />
+            <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+            <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+          </div>
+          <figcaption class="mono">FIG.00 — FEATURED ASSEMBLY, ISO VIEW</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== CAPABILITIES ===================== -->
+    <section class="section capabilities" id="capabilities" aria-labelledby="cap-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono"><span class="eyebrow__no">02</span> / CAPABILITIES</p>
+          <h2 id="cap-title" class="section__title">The CAD toolset I build with</h2>
+        </header>
+
+        <!-- TODO[COPY]: trim/expand to match what you actually want to be hired for -->
+        <ul class="cap-grid">
+          <li class="cap">
+            <span class="cap__no mono">A1</span>
+            <h3>Part &amp; Assembly Modeling</h3>
+            <p>Robust, fully-defined sketches and feature trees; top-down assemblies with mates, in-context references and design tables.</p>
+          </li>
+          <li class="cap">
+            <span class="cap__no mono">A2</span>
+            <h3>Sheet Metal</h3>
+            <p>Flanges, bends and flat patterns built to real gauge and bend-radius constraints for laser + brake fabrication.</p>
+          </li>
+          <li class="cap">
+            <span class="cap__no mono">A3</span>
+            <h3>Surfacing</h3>
+            <p>Lofted and boundary surfaces for aero / bodywork geometry, knit into watertight solids.</p>
+          </li>
+          <li class="cap">
+            <span class="cap__no mono">A4</span>
+            <h3>Simulation (FEA)</h3>
+            <p>Static structural studies to size members, check factors of safety, and drive design iterations.</p>
+          </li>
+          <li class="cap">
+            <span class="cap__no mono">A5</span>
+            <h3>Drawings &amp; GD&amp;T</h3>
+            <p>Manufacturing drawings with dimensions, tolerances, datums and BOMs — the deliverable the shop actually uses.</p>
+          </li>
+          <li class="cap">
+            <span class="cap__no mono">A6</span>
+            <h3>Design for Manufacturing</h3>
+            <p>Material, process and cost-aware decisions so parts are buildable, not just pretty in the viewport.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PROJECT (01) ===================== -->
+    <section class="section project" id="featured" aria-labelledby="p1-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono"><span class="eyebrow__no">03</span> / FEATURED PROJECT</p>
+          <!-- TODO[COPY]: replace with the real project name -->
+          <h2 id="p1-title" class="section__title">Project Name — Subsystem / Assembly</h2>
+          <!-- TODO[COPY]: 1–2 sentence description of what it is and what it does -->
+          <p class="project__desc">
+            A short, concrete description of the project goes here: what the
+            assembly is, the problem it solves on the vehicle, and what was
+            engineered into it. Keep it to one or two sentences — let the
+            renders and the spec block carry the detail.
+          </p>
+        </header>
+
+        <div class="project__body">
+          <!-- Title-block style metadata table -->
+          <div class="titleblock" aria-label="Project specifications">
+            <div class="tb__row"><span class="tb__k mono">TEAM</span><span class="tb__v">Purdue VIP — <!-- TODO[COPY]: team name --> Team Name</span></div>
+            <div class="tb__row"><span class="tb__k mono">MY ROLE</span><span class="tb__v"><!-- TODO[COPY]: e.g. CAD lead, modeled X & Y -->CAD designer — modeled &amp; detailed the subassembly</span></div>
+            <div class="tb__row"><span class="tb__k mono">SOFTWARE</span><span class="tb__v">SolidWorks <!-- TODO[COPY]: version/year -->20XX</span></div>
+            <div class="tb__row"><span class="tb__k mono">TIMEFRAME</span><span class="tb__v"><!-- TODO[COPY] -->Semester / Year</span></div>
+            <div class="tb__row tb__row--tags">
+              <span class="tb__k mono">SKILLS</span>
+              <span class="tb__v tags">
+                <!-- TODO[COPY]: keep only the tags that apply -->
+                <span class="tag mono">Assemblies</span>
+                <span class="tag mono">Sheet&nbsp;Metal</span>
+                <span class="tag mono">Surfacing</span>
+                <span class="tag mono">Simulation&nbsp;/&nbsp;FEA</span>
+                <span class="tag mono">Drawings&nbsp;/&nbsp;GD&amp;T</span>
+                <span class="tag mono">DFM</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Gallery with click-to-enlarge lightbox -->
+          <div class="gallery" data-gallery>
+            <!-- TODO[IMAGE]: replace each src + alt + caption with your real renders -->
+            <figure class="shot">
+              <button class="shot__btn" type="button"
+                data-full="assets/images/gallery-1.svg"
+                data-caption="FIG.01 — Exploded view of the assembly. (placeholder)">
+                <img src="assets/images/gallery-1.svg" alt="Placeholder render — exploded assembly view." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.01</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button"
+                data-full="assets/images/gallery-2.svg"
+                data-caption="FIG.02 — Sheet-metal detail. (placeholder)">
+                <img src="assets/images/gallery-2.svg" alt="Placeholder render — sheet metal detail." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.02</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button"
+                data-full="assets/images/gallery-3.svg"
+                data-caption="FIG.03 — FEA stress plot. (placeholder)">
+                <img src="assets/images/gallery-3.svg" alt="Placeholder render — FEA stress plot." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.03</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button"
+                data-full="assets/images/gallery-4.svg"
+                data-caption="FIG.04 — Manufacturing drawing with GD&T. (placeholder)">
+                <img src="assets/images/gallery-4.svg" alt="Placeholder render — manufacturing drawing." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.04</span>
+              </button>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT 02 (PLACEHOLDER) ===================== -->
+    <!-- TODO[PROJECT 2]: you'll send details for this one. Same structure as above. -->
+    <section class="section project project--alt" id="project-2" aria-labelledby="p2-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono"><span class="eyebrow__no">04</span> / PROJECT <span class="pill mono">DRAFT</span></p>
+          <h2 id="p2-title" class="section__title">Second Project — Title TBD</h2>
+          <p class="project__desc">Placeholder description for your second project. Send me the details and I'll drop them in.</p>
+        </header>
+        <div class="project__body">
+          <div class="titleblock" aria-label="Project specifications">
+            <div class="tb__row"><span class="tb__k mono">TEAM</span><span class="tb__v">TBD</span></div>
+            <div class="tb__row"><span class="tb__k mono">MY ROLE</span><span class="tb__v">TBD</span></div>
+            <div class="tb__row"><span class="tb__k mono">SOFTWARE</span><span class="tb__v">SolidWorks</span></div>
+            <div class="tb__row"><span class="tb__k mono">TIMEFRAME</span><span class="tb__v">TBD</span></div>
+            <div class="tb__row tb__row--tags">
+              <span class="tb__k mono">SKILLS</span>
+              <span class="tb__v tags">
+                <span class="tag tag--ghost mono">TBD</span>
+                <span class="tag tag--ghost mono">TBD</span>
+                <span class="tag tag--ghost mono">TBD</span>
+              </span>
+            </div>
+          </div>
+          <div class="gallery" data-gallery>
+            <figure class="shot">
+              <button class="shot__btn" type="button" data-full="assets/images/p2-1.svg" data-caption="Project 02 — FIG.01 (placeholder)">
+                <img src="assets/images/p2-1.svg" alt="Placeholder render — project 2, figure 1." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.01</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button" data-full="assets/images/p2-2.svg" data-caption="Project 02 — FIG.02 (placeholder)">
+                <img src="assets/images/p2-2.svg" alt="Placeholder render — project 2, figure 2." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.02</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button" data-full="assets/images/p2-3.svg" data-caption="Project 02 — FIG.03 (placeholder)">
+                <img src="assets/images/p2-3.svg" alt="Placeholder render — project 2, figure 3." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.03</span>
+              </button>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECT 03 (PLACEHOLDER) ===================== -->
+    <!-- TODO[PROJECT 3]: you'll send details for this one too. -->
+    <section class="section project" id="project-3" aria-labelledby="p3-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow mono"><span class="eyebrow__no">05</span> / PROJECT <span class="pill mono">DRAFT</span></p>
+          <h2 id="p3-title" class="section__title">Third Project — Title TBD</h2>
+          <p class="project__desc">Placeholder description for your third project. Send me the details and I'll drop them in.</p>
+        </header>
+        <div class="project__body">
+          <div class="titleblock" aria-label="Project specifications">
+            <div class="tb__row"><span class="tb__k mono">TEAM</span><span class="tb__v">TBD</span></div>
+            <div class="tb__row"><span class="tb__k mono">MY ROLE</span><span class="tb__v">TBD</span></div>
+            <div class="tb__row"><span class="tb__k mono">SOFTWARE</span><span class="tb__v">SolidWorks</span></div>
+            <div class="tb__row"><span class="tb__k mono">TIMEFRAME</span><span class="tb__v">TBD</span></div>
+            <div class="tb__row tb__row--tags">
+              <span class="tb__k mono">SKILLS</span>
+              <span class="tb__v tags">
+                <span class="tag tag--ghost mono">TBD</span>
+                <span class="tag tag--ghost mono">TBD</span>
+                <span class="tag tag--ghost mono">TBD</span>
+              </span>
+            </div>
+          </div>
+          <div class="gallery" data-gallery>
+            <figure class="shot">
+              <button class="shot__btn" type="button" data-full="assets/images/p3-1.svg" data-caption="Project 03 — FIG.01 (placeholder)">
+                <img src="assets/images/p3-1.svg" alt="Placeholder render — project 3, figure 1." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.01</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button" data-full="assets/images/p3-2.svg" data-caption="Project 03 — FIG.02 (placeholder)">
+                <img src="assets/images/p3-2.svg" alt="Placeholder render — project 3, figure 2." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.02</span>
+              </button>
+            </figure>
+            <figure class="shot">
+              <button class="shot__btn" type="button" data-full="assets/images/p3-3.svg" data-caption="Project 03 — FIG.03 (placeholder)">
+                <img src="assets/images/p3-3.svg" alt="Placeholder render — project 3, figure 3." loading="lazy" width="800" height="600" />
+                <span class="shot__tag mono">FIG.03</span>
+              </button>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER / TITLE BLOCK ===================== -->
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2 class="contact__title">Let's build something that has to actually fit together.</h2>
+        <div class="contact__links">
+          <!-- TODO[LINKS]: replace with real profile URLs -->
+          <a class="btn btn--solid" href="mailto:sohomd913@gmail.com">sohomd913@gmail.com</a>
+          <a class="btn btn--ghost mono" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn--ghost mono" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+      <!-- Drawing title block -->
+      <div class="drawing-tb" aria-label="Document title block">
+        <div class="dtb__cell dtb__cell--wide">
+          <span class="dtb__k mono">DRAWN BY</span>
+          <span class="dtb__v">Sohom Das</span>
+        </div>
+        <div class="dtb__cell">
+          <span class="dtb__k mono">TITLE</span>
+          <span class="dtb__v">CAD Portfolio</span>
+        </div>
+        <div class="dtb__cell">
+          <span class="dtb__k mono">SHEET</span>
+          <span class="dtb__v">1 OF 1</span>
+        </div>
+        <div class="dtb__cell">
+          <span class="dtb__k mono">REV</span>
+          <span class="dtb__v">A</span>
+        </div>
+        <div class="dtb__cell">
+          <span class="dtb__k mono">DATE</span>
+          <!-- TODO[COPY]: bump on major updates -->
+          <span class="dtb__v" id="tb-date">2026</span>
+        </div>
+      </div>
+      <p class="colophon mono">© <span id="year">2026</span> SOHOM DAS · HAND-BUILT IN HTML/CSS/JS · NO FRAMEWORK</p>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close (Esc)">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous (←)">‹</button>
+    <figure class="lightbox__stage">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox__cap mono" id="lightbox-cap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next (→)">›</button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
