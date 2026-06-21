@@ -22,10 +22,17 @@
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%2314202b'/><text x='50' y='68' font-family='monospace' font-size='52' font-weight='700' fill='%23e8e7e1' text-anchor='middle'>SD</text></svg>" />
 
-  <!-- Fonts: Archivo (industrial grotesque) + IBM Plex Mono (data labels). -->
+  <!-- Fonts: Archivo (industrial grotesque) + IBM Plex Mono (data labels).
+       Loaded non-render-blocking so the page paints instantly with system
+       fallbacks and upgrades when the webfonts arrive. -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+  </noscript>
 
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
